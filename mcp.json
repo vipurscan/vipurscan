@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "vipurscan": {
+      "type": "http",
+      "url": "https://vipurscan.xyz/mcp/public"
+    }
+  }
+}
