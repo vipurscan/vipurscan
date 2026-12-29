@@ -1,0 +1,16 @@
+{
+  "name": "vipurscan",
+  "description": "VipurScan plugins for AI assistants",
+  "owner": {
+    "name": "VipurScan",
+    "email": "support@vipurscan.xyz"
+  },
+  "plugins": [
+    {
+      "name": "vipurscan",
+      "source": "./",
+      "description": "Live crypto derivatives data: funding rates, open interest and liquidations for 1,000+ coins across 22 venues. Free, no API key.",
+      "homepage": "https://vipurscan.xyz"
+    }
+  ]
+}

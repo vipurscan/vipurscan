@@ -1,0 +1,21 @@
+{
+  "name": "vipurscan",
+  "version": "1.1.0",
+  "description": "Live crypto derivatives data: funding rates, open interest and liquidations for 1,000+ coins across 22 venues. Free, no API key.",
+  "author": {
+    "name": "VipurScan",
+    "url": "https://vipurscan.xyz"
+  },
+  "homepage": "https://vipurscan.xyz",
+  "repository": "https://github.com/vipurscan/vipurscan-skill",
+  "license": "MIT",
+  "keywords": [
+    "vipurscan",
+    "crypto derivatives",
+    "funding rates",
+    "open interest",
+    "liquidations"
+  ],
+  "privacyPolicyUrl": "https://vipurscan.xyz/privacy",
+  "mcpServers": "./mcp.json"
+}
