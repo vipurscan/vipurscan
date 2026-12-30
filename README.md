@@ -25,7 +25,7 @@ https://vipurscan.xyz/mcp/public
 **Claude Code, as a plugin:**
 
 ```
-/plugin marketplace add vipurscan/vipurscan-skill
+/plugin marketplace add vipurscan/vipurscan
 /plugin install vipurscan@vipurscan
 ```
 
@@ -38,7 +38,7 @@ claude mcp add --transport http vipurscan https://vipurscan.xyz/mcp/public
 **Skill only:**
 
 ```bash
-npx skills add vipurscan/vipurscan-skill
+npx skills add vipurscan/vipurscan
 ```
 
 ## What's inside
