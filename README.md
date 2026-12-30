@@ -16,12 +16,6 @@ Free. No account and no API key.
 
 ## Install
 
-**Any assistant that accepts a custom MCP server** (Claude, Grok, Cursor): add this URL, with no sign-in.
-
-```
-https://vipurscan.xyz/mcp/public
-```
-
 **Claude Code, as a plugin:**
 
 ```
@@ -29,17 +23,13 @@ https://vipurscan.xyz/mcp/public
 /plugin install vipurscan@vipurscan
 ```
 
-**Claude Code, the connection only:**
-
-```bash
-claude mcp add --transport http vipurscan https://vipurscan.xyz/mcp/public
-```
-
 **Skill only:**
 
 ```bash
 npx skills add vipurscan/vipurscan
 ```
+
+**Other assistants:** see the [setup page](https://vipurscan.xyz/mcp/public).
 
 ## What's inside
 
@@ -56,9 +46,9 @@ There are no scripts, hooks or binaries.
 - It needs no credentials and doesn't read any from your machine.
 - All 7 tools are read-only. `create_alert` prepares an alert and returns a link. The alert is set only when you open that link, sign in and confirm.
 
-## Going further
+## What it doesn't cover
 
-Up to 30 days of history, ranking every coin, liquidation records, and creating or deleting alerts from chat are on a second endpoint that needs a [VipurScan key](https://vipurscan.xyz/api-keys). See the [API docs](https://vipurscan.xyz/api-docs).
+The data is live only. History, rankings across every coin and liquidation records are on [vipurscan.xyz](https://vipurscan.xyz).
 
 ## About the data
 

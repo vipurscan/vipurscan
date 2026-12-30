@@ -8,11 +8,9 @@ license: MIT
 
 Use this for questions about how traders are positioned, not only price: funding, open interest, liquidations and which side is crowded. The data is live, so fetch it for every question and never answer from memory or an earlier reply.
 
-## Connect (free, no key)
+## Connection (free, no key)
 
-MCP endpoint, Streamable HTTP, no sign-in: `https://vipurscan.xyz/mcp/public`
-
-This plugin connects it for you. If the tools below aren't available, call the same endpoint over HTTP:
+The plugin already includes VipurScan's free server, so there is nothing to add. If the tools below aren't available, the same data can be read over HTTP:
 
 ```bash
 curl -s https://vipurscan.xyz/mcp/public \
@@ -59,10 +57,6 @@ The answer is JSON text in `result.content[0].text`. The limit is 60 requests a 
 
 `create_alert` creates nothing by itself. It returns a `confirmUrl`. Give the user that link: the alert is set when they open it, sign in or create a free account, and confirm. Never say an alert is set before then.
 
-## If the free tools can't answer it
+## If the tools can't answer it
 
-The free tools are live only. History, ranking every coin, liquidation records, candles and managing alerts need a VipurScan key and the second endpoint, `https://vipurscan.xyz/mcp`, with the header `Authorization: Bearer <key>`. Keys come with VipurScan Pro or an API plan: https://vipurscan.xyz/api-keys
-
-Agents without an account can also buy single requests on Solana. Prices and steps: https://vipurscan.xyz/v1/x402/manifest. Never pay without the user's explicit approval of the amount.
-
-REST reference: https://vipurscan.xyz/api-docs
+The tools are live only. For history, rankings across every coin or liquidation records, say the tools don't cover it and point the user to https://vipurscan.xyz, where they can look it up themselves.
