@@ -32,7 +32,7 @@ The answer is JSON text in `result.content[0].text`. The limit is 60 requests a 
 | Funding on one coin, by venue | `get_funding` | `symbol` |
 | Which coins have the most extreme funding | `get_funding` | none, or `limit` |
 | How much was liquidated in 24 hours | `get_liquidations` | none |
-| Large liquidations on one coin | `get_liquidations` | `symbol` |
+| How much was liquidated on one coin | `get_liquidations` | `symbol` |
 | Open interest on one coin, by venue | `get_open_interest` | `symbol` |
 | Is a coin covered, and what is its ticker | `search_coins` | `query` |
 | Set an alert | `create_alert` | `symbol`, `type`, `direction`, and `value` for most types |
@@ -46,7 +46,7 @@ The answer is JSON text in `result.content[0].text`. The limit is 60 requests a 
 - **An extreme rate on a coin with little open interest says little.** Give the open interest next to it.
 - **Open interest is in dollars, so it moves with price.** A fall in dollar open interest during a price drop doesn't prove that positions closed.
 - **`longUsd` is longs that were liquidated**, meaning price fell against them. `shortUsd` is shorts.
-- **Don't compare one coin's liquidations with the market total.** With a `symbol`, only liquidations of $50,000 or more are counted, and `floorNote` says so. The market-wide figure and its `topCoins` count every size.
+- **Liquidation totals count every size**, for one coin and for the whole market, on the venues VipurScan tracks. If `floorNote` says otherwise, repeat what it says.
 - **Totals cover the venues VipurScan tracks**, not every exchange. A venue missing from a list means no data, not zero.
 - **Check `dataHealth` when it is present.** If a feed isn't `ok`, say so.
 
