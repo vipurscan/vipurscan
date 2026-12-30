@@ -8,18 +8,9 @@ license: MIT
 
 Use this for questions about how traders are positioned, not only price: funding, open interest, liquidations and which side is crowded. The data is live, so fetch it for every question and never answer from memory or an earlier reply.
 
-## Connection (free, no key)
+## Connection
 
-The plugin already includes VipurScan's free server, so there is nothing to add. If the tools below aren't available, the same data can be read over HTTP:
-
-```bash
-curl -s https://vipurscan.xyz/mcp/public \
-  -H 'content-type: application/json' \
-  -H 'accept: application/json, text/event-stream' \
-  -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"get_coin_snapshot","arguments":{"symbol":"SOL"}}}'
-```
-
-The answer is JSON text in `result.content[0].text`. The limit is 60 requests a minute.
+The tools below come from VipurScan's free server, which is part of this plugin. There is no sign-in and no key, and the limit is 60 requests a minute. If the tools aren't available, say so and point the user to [vipurscan.xyz](https://vipurscan.xyz). Don't answer from memory.
 
 ## Which tool
 
@@ -59,4 +50,4 @@ The answer is JSON text in `result.content[0].text`. The limit is 60 requests a 
 
 ## If the tools can't answer it
 
-The tools are live only. For history, rankings across every coin or liquidation records, say the tools don't cover it and point the user to https://vipurscan.xyz, where they can look it up themselves.
+The tools are live only. For history, rankings across every coin or liquidation records, say the tools don't cover it and point the user to [vipurscan.xyz](https://vipurscan.xyz), where they can look it up themselves.

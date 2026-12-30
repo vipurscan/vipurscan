@@ -14,37 +14,21 @@ Free. No account and no API key.
 - Where is SOL's open interest, by exchange?
 - Alert me when ETH funding flips negative.
 
-## Install
+## Set up
 
-**Claude Code, as a plugin:**
-
-```
-/plugin marketplace add vipurscan/vipurscan
-/plugin install vipurscan@vipurscan
-```
-
-**Skill only:**
-
-```bash
-npx skills add vipurscan/vipurscan
-```
-
-**Other assistants:** see the [setup page](https://vipurscan.xyz/mcp/public).
+The [setup page](https://vipurscan.xyz/mcp/public) shows how to connect Claude, Grok, Cursor and other assistants.
 
 ## What's inside
 
-| File | What it does |
-|---|---|
-| `skills/vipurscan/SKILL.md` | Which tool answers which question, and how to read the numbers correctly |
-| `mcp.json` | The free connection |
+- A skill that tells the assistant which tool answers which question, and how to read the numbers correctly.
+- A connection to VipurScan's free data server.
 
-There are no scripts, hooks or binaries.
+Nothing runs on your computer.
 
-## Network and credentials
+## Privacy
 
-- The plugin connects to one host: `vipurscan.xyz`.
-- It needs no credentials and doesn't read any from your machine.
-- All 7 tools are read-only. `create_alert` prepares an alert and returns a link. The alert is set only when you open that link, sign in and confirm.
+- The plugin connects to one host, vipurscan.xyz, and needs no account or key.
+- All 7 tools are read-only. The alert tool prepares an alert and returns a link. The alert is set only when you open that link, sign in and confirm.
 
 ## What it doesn't cover
 
